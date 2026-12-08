@@ -10,7 +10,9 @@ export default function HomePage() {
     <main>
       <Navbar />
       <section className="hero" id="top">
-        <div className="hero-backdrop" />
+        <video className="hero-video" autoPlay loop muted playsInline poster="/home-hero.png" aria-hidden="true">
+          <source src="/hero-video.mp4" type="video/mp4" />
+        </video>
         <div className="hero-copy">
           <p className="hero-brand">ARRAY</p>
           <p className="hero-tagline">Luxury home builder</p>

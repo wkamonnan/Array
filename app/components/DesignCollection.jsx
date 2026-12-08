@@ -30,8 +30,11 @@ export default function DesignCollection() {
                 onClick={() => selectStyle(index)}
               >
                 <img src={style.image} alt="" />
-                {isActive && <span className="design-slide-title">{style.title}</span>}
-                {!isActive && <span className="design-slide-action">View style ↗</span>}
+                <span className="design-slide-action" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </span>
               </button>
             )
           })}

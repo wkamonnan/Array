@@ -656,7 +656,7 @@ main {
   display: flex;
   min-height: 100svh;
   align-items: center;
-  padding: 7vh 0;
+  padding: 128px 0;
   background: #fff;
 }
 
@@ -740,31 +740,41 @@ main {
   top: 112%;
 }
 
-.design-slide-title {
+.design-slide::after {
+  content: '';
   position: absolute;
-  inset: auto 0 0;
-  padding: 13px 16px;
-  background: linear-gradient(transparent, rgba(3,14,33,.66));
-  color: white;
-  font-size: 12px;
-  letter-spacing: .12em;
-  text-transform: uppercase;
+  z-index: 1;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(8,19,43,.14), rgba(8,19,43,.42));
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .3s ease;
 }
 
 .design-slide-action {
   position: absolute;
-  z-index: 1;
-  inset: auto 0 0;
-  padding: 8px 4px 5px;
-  background: linear-gradient(transparent, rgba(10,20,47,.72));
+  z-index: 2;
+  top: 16px;
+  right: 16px;
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 1px solid rgba(255,255,255,.72);
+  border-radius: 50%;
+  background: rgba(8,19,43,.24);
   color: #fff;
-  font-size: 10px;
-  font-weight: 400;
-  letter-spacing: .1em;
-  text-align: center;
-  text-transform: uppercase;
   opacity: 0;
   transition: opacity .25s ease;
+}
+
+.design-slide-action svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 @media (hover: hover) and (min-width: 641px) {
@@ -775,11 +785,6 @@ main {
   .design-slide-active:hover img {
     filter: saturate(1.12) contrast(1.05) brightness(.94);
     transform: scale(1.04);
-  }
-
-  .design-slide-active:hover .design-slide-title {
-    padding-bottom: 18px;
-    background: linear-gradient(transparent, rgba(3,14,33,.82));
   }
 
   .design-slide-previous:hover,
@@ -799,6 +804,13 @@ main {
   .design-slide-previous:focus-visible img,
   .design-slide-next:focus-visible img {
     filter: saturate(1.12) contrast(1.04);
+  }
+
+  .design-slide-previous:hover::after,
+  .design-slide-next:hover::after,
+  .design-slide-previous:focus-visible::after,
+  .design-slide-next:focus-visible::after {
+    opacity: 1;
   }
 
   .design-slide-previous:hover .design-slide-action,
@@ -2469,6 +2481,12 @@ main {
     margin: 0;
     justify-self: center;
     align-self: center;
+  }
+
+  .living-smart figcaption {
+    width: max-content;
+    max-width: none;
+    white-space: nowrap;
   }
 
   .living-built {

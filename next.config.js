@@ -1,3 +1,4 @@
+
 import { fileURLToPath } from 'node:url'
 
 const nextConfig = {

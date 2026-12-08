@@ -130,13 +130,31 @@ export default function HomePage() {
       </section>
 
       <section className="process">
-        <div className="process-background" />
+        <video className="process-background" autoPlay loop muted playsInline aria-hidden="true">
+          <source src="/video-footer.mp4" type="video/mp4" />
+        </video>
         <div className="process-title"><SectionEyebrow>Working process</SectionEyebrow><h2>From vision to handover</h2></div>
         <div className="process-steps">
-          <article><small>01</small><h3>Consult</h3><p>Design brief &amp; site assessment</p></article>
-          <article><small>02</small><h3>Design</h3><p>Concept, plans &amp; cost proposal</p></article>
-          <article><small>03</small><h3>Build</h3><p>Project plan &amp; progress updates</p></article>
-          <article><small>04</small><h3>Handover</h3><p>Handover &amp; Array care</p></article>
+          <details className="process-step-consult">
+            <summary><small>01</small><h3>Consult</h3></summary>
+            <p className="process-step-detail">Discuss your lifestyle, needs and budget, then survey the site and assess its conditions.</p>
+            <p className="process-step-summary">Design brief &amp; site assessment</p>
+          </details>
+          <details className="process-step-design">
+            <summary><small>02</small><h3>Design</h3></summary>
+            <p className="process-step-detail">Develop the home concept, floor plans and 3D views, then refine design details and costs.</p>
+            <p className="process-step-summary">Concept, plans &amp; cost proposal</p>
+          </details>
+          <details className="process-step-build">
+            <summary><small>03</small><h3>Build</h3></summary>
+            <p className="process-step-detail">Confirm the contract and permits, then begin construction with quality and progress monitoring.</p>
+            <p className="process-step-summary">Project plan &amp; progress updates</p>
+          </details>
+          <details className="process-step-handover">
+            <summary><small>04</small><h3>Handover</h3></summary>
+            <p className="process-step-detail">Inspect and test the completed home, hand it over and provide after-sales support through ARRAY CARE.</p>
+            <p className="process-step-summary">Handover &amp; Array care</p>
+          </details>
         </div>
       </section>
 

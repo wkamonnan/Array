@@ -53,23 +53,48 @@ export default function HomePage() {
           <h2>Service</h2>
           <p>We bring thoughtful design and architectural expertise together to create homes that reflect individual lifestyles. From the first concept to the finest details, every space is shaped with purpose and precision.</p>
         </div>
+        <svg className="service-sketch-filters" aria-hidden="true">
+          <defs>
+            <filter id="service-sketch" colorInterpolationFilters="sRGB">
+              <feColorMatrix type="saturate" values="0" result="gray" />
+              <feGaussianBlur in="gray" stdDeviation="0.55" result="soft" />
+              <feConvolveMatrix
+                in="soft"
+                order="3"
+                kernelMatrix="0 -1 0 -1 4 -1 0 -1 0"
+                preserveAlpha="true"
+                result="edges"
+              />
+              <feComponentTransfer in="edges">
+                <feFuncR type="table" tableValues="1 0.25 0" />
+                <feFuncG type="table" tableValues="1 0.25 0" />
+                <feFuncB type="table" tableValues="1 0.25 0" />
+              </feComponentTransfer>
+            </filter>
+          </defs>
+        </svg>
         <div className="service-gallery">
           <figure className="service-card service-card-tall">
-            <img src="/home-exterior.png" alt="Architectural planning for a custom residence" />
-            <figcaption>Architectural design</figcaption>
+            <img className="service-card-photo" src="/home-exterior.png" alt="Architectural planning for a custom residence" />
+            <img className="service-card-sketch" src="/home-exterior.png" alt="" aria-hidden="true" />
           </figure>
           <figure className="service-card service-card-mid">
-            <img src="/home-interior.png" alt="Warm contemporary interior with a floating staircase" />
-            <figcaption>Design &amp; build</figcaption>
+            <img className="service-card-photo" src="/home-interior.png" alt="Warm contemporary interior with a floating staircase" />
+            <img className="service-card-sketch" src="/home-interior.png" alt="" aria-hidden="true" />
           </figure>
           <figure className="service-card service-card-tall">
-            <img src="/home-hero.png" alt="A modern home set within a lush garden" />
-            <figcaption>Interior design &amp; construction</figcaption>
+            <img className="service-card-photo" src="/home-hero.png" alt="A modern home set within a lush garden" />
+            <img className="service-card-sketch" src="/home-hero.png" alt="" aria-hidden="true" />
           </figure>
         </div>
         <div className="service-footer">
           <p>At Array, we bring architecture, interior design, and construction together to create thoughtfully designed homes. Every project is tailored to your vision, with a focus on individuality, functionality, and timeless design.</p>
-          <a className="outline-link dark-link" href="#contact">Explore our service <span>⟶</span></a>
+          <a className="outline-link" href="#contact">
+            Explore our service
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="currentColor" className="arrow-icon" aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
         </div>
       </section>
 

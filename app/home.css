@@ -439,8 +439,8 @@ main {
 }
 
 .drawer-language-options button[aria-pressed='true'] {
-  border-color: var(--navy);
-  background: var(--navy);
+  border-color: var(--gold);
+  background: var(--gold);
   color: white;
 }
 
@@ -513,6 +513,22 @@ main {
   background: rgba(175,135,70,.72);
   color: var(--paper);
   border-color: rgba(175,135,70,.9);
+}
+
+.outline-link:not(.hero-cta),
+.form-submit,
+.drawer-language-options button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.outline-link:not(.hero-cta):active,
+.outline-link:not(.hero-cta):focus-visible,
+.form-submit:hover,
+.form-submit:active,
+.form-submit:focus-visible {
+  border-color: rgba(175,135,70,.9);
+  color: var(--paper);
+  background: rgba(175,135,70,.72);
 }
 
 .arrow-icon {
@@ -962,23 +978,47 @@ main {
 
 .service-card {
   position: relative;
-  height: clamp(280px, 35vw, 430px);
+  height: clamp(280px, 35vw, 532px);
   margin: 0;
   overflow: hidden;
   background: #ddd;
 }
 
+.service-sketch-filters {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
 .service-card-mid {
-  margin-top: 70px;
-  height: clamp(260px, 32vw, 390px);
+  margin-top: 0;
 }
 
 .service-card img {
-  transition: transform .5s;
+  transition: opacity .55s ease, transform .5s ease;
+}
+
+.service-card-photo {
+  opacity: 0;
+}
+
+.service-card-sketch {
+  filter: url(#service-sketch);
+  opacity: 1;
+  transition: opacity .55s ease, transform .5s ease;
 }
 
 .service-card:hover img {
   transform: scale(1.04);
+}
+
+.service-card:hover .service-card-photo {
+  opacity: 1;
+}
+
+.service-card:hover .service-card-sketch {
+  opacity: 0;
 }
 
 .service-card::after {
@@ -986,17 +1026,6 @@ main {
   position: absolute;
   inset: 50% 0 0;
   background: linear-gradient(transparent, rgba(5,13,31,.55));
-}
-
-.service-card figcaption {
-  position: absolute;
-  z-index: 1;
-  left: 18px;
-  bottom: 17px;
-  color: white;
-  font-size: 12px;
-  letter-spacing: .14em;
-  text-transform: uppercase;
 }
 
 .service-footer {
@@ -1016,15 +1045,34 @@ main {
   text-align: right;
 }
 
-.dark-link {
-  border-color: #7d879a;
-  color: var(--ink);
-  background: rgba(9,21,50,.035);
+.services .section-intro > p,
+.services .service-footer p {
+  color: var(--navy-soft);
+  font-weight: 200;
 }
 
-.dark-link:hover {
-  background: rgba(9,21,50,.78);
-  color: white;
+.services .section-intro > p,
+.services .service-footer p {
+  font-size: clamp(12px, 1.1vw, 16px);
+}
+
+.services .section-intro > p,
+.services .service-footer p {
+  color: #6C7282;
+}
+
+.services .outline-link {
+  border-color: var(--navy-soft);
+  color: var(--navy-soft);
+  background: transparent;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.services .outline-link:hover {
+  border-color: var(--gold);
+  color: var(--paper);
+  background: var(--gold);
 }
 
 .projects {
@@ -1378,6 +1426,7 @@ main {
   letter-spacing: .12em;
   text-transform: uppercase;
   cursor: default;
+  transition: background-color .2s, color .2s, border-color .2s;
 }
 
 .privacy-note {
@@ -1533,6 +1582,10 @@ main {
 
   .stats-panel {
     gap: 24px;
+  }
+
+  .service-gallery {
+    grid-template-columns: 1fr;
   }
 
   .stat strong {
@@ -1973,7 +2026,7 @@ main {
   }
 
   .service-gallery {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 12px;
     margin: 40px 0 30px;
   }
@@ -1983,17 +2036,15 @@ main {
   }
 
   .service-card-mid {
-    height: 220px;
-    margin-top: 36px;
+    height: 240px;
   }
 
-  .service-card:last-child {
+  .service-card-photo {
+    opacity: 1;
+  }
+
+  .service-card-sketch {
     display: none;
-  }
-
-  .service-card figcaption {
-    left: 11px;
-    font-size: 12px;
   }
 
   .service-footer p {
@@ -2183,4 +2234,21 @@ main {
   .hero {
     background: url('/home-hero.png') center / cover no-repeat;
   }
+}
+
+@media (min-width: 1025px) {
+  .service-gallery {
+    padding-bottom: clamp(128px, 17.5vw, 128px);
+  }
+
+  .service-card-mid {
+    transform: translateY(20%);
+  }
+
+  .services .section-intro > p,
+  .services .service-footer p {
+    font-size: clamp(16px, 1.4vw, 20px);
+    font-weight: 300;
+  }
+
 }

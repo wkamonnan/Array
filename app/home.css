@@ -1424,6 +1424,12 @@ main {
   .menu-toggle {
     display: inline-flex;
   }
+
+  .hero-cta {
+    right: auto;
+    bottom: 8%;
+    left: 7.3%;
+  }
 }
 
 @media (max-width: 640px) {
@@ -1476,8 +1482,9 @@ main {
   }
 
   .hero-cta {
-    right: 7%;
+    right: auto;
     bottom: 8%;
+    left: 7%;
   }
 
   .scroll-cue {

@@ -1,8 +1,8 @@
-import '../src/index.css'
+import './home.css'
 
 export const metadata = {
   title: 'array',
-  description: 'Get started with Array',
+  description: 'Architect-led luxury home builder in Bangkok.',
   icons: {
     icon: '/favicon.svg',
   },

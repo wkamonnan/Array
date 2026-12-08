@@ -710,7 +710,7 @@ main {
   width: 94%;
   height: 78%;
   opacity: 1;
-  cursor: default;
+  cursor: pointer;
   transform: translate(-50%, -50%) scale(1);
 }
 
@@ -787,6 +787,16 @@ main {
     transform: scale(1.04);
   }
 
+  .design-slide-active:hover::after,
+  .design-slide-active:focus-visible::after {
+    opacity: 1;
+  }
+
+  .design-slide-active:hover .design-slide-action,
+  .design-slide-active:focus-visible .design-slide-action {
+    opacity: 1;
+  }
+
   .design-slide-previous:hover,
   .design-slide-next:hover,
   .design-slide-previous:focus-visible,
@@ -806,19 +816,6 @@ main {
     filter: saturate(1.12) contrast(1.04);
   }
 
-  .design-slide-previous:hover::after,
-  .design-slide-next:hover::after,
-  .design-slide-previous:focus-visible::after,
-  .design-slide-next:focus-visible::after {
-    opacity: 1;
-  }
-
-  .design-slide-previous:hover .design-slide-action,
-  .design-slide-next:hover .design-slide-action,
-  .design-slide-previous:focus-visible .design-slide-action,
-  .design-slide-next:focus-visible .design-slide-action {
-    opacity: 1;
-  }
 }
 
 .design-content {

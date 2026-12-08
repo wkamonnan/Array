@@ -495,8 +495,9 @@ main {
 }
 
 .outline-link:hover {
-  background: #fff;
-  color: var(--navy);
+  background: var(--gold);
+  color: var(--paper);
+  border: 1px solid var(--gold);
 }
 
 .arrow-icon {

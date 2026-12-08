@@ -2434,10 +2434,6 @@ main {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-video {
-    display: none;
-  }
-
   .design-slide {
     transition: none;
   }

@@ -198,6 +198,20 @@ main {
   transition: background-color .2s, color .2s;
 }
 
+.site-header:not(.site-header--solid) .desktop-language .language-trigger {
+  border-color: rgba(255,255,255,.55);
+  background: rgba(10,20,47,.12);
+  -webkit-backdrop-filter: blur(3px) saturate(150%);
+  backdrop-filter: blur(3px) saturate(150%);
+}
+
+.site-header:not(.site-header--solid) .desktop-language .language-trigger:hover,
+.site-header:not(.site-header--solid) .desktop-language .language-trigger:focus-visible,
+.site-header:not(.site-header--solid) .desktop-language .language-trigger[aria-expanded='true'] {
+  border-color: rgba(255,255,255,.8);
+  background: rgba(255,255,255,.25);
+}
+
 .language-trigger:hover, .language-trigger:focus-visible, .language-trigger[aria-expanded='true'] {
   background: rgba(255,255,255,.14);
 }
@@ -487,17 +501,20 @@ main {
   border: 1px solid rgba(255,255,255,.75);
   padding: 10px 13px;
   color: #fff;
+  background: rgba(10,20,47,.12);
+  -webkit-backdrop-filter: blur(3px) saturate(150%);
+  backdrop-filter: blur(3px) saturate(150%);
   font-size: 12px;
   font-weight: 200;
   letter-spacing: .08em;
   text-transform: uppercase;
-  transition: background .2s, color .2s;
+  transition: background-color .2s, color .2s, border-color .2s;
 }
 
 .outline-link:hover {
-  background: var(--gold);
+  background: rgba(175,135,70,.72);
   color: var(--paper);
-  border: 1px solid var(--gold);
+  border-color: rgba(175,135,70,.9);
 }
 
 .arrow-icon {
@@ -847,10 +864,11 @@ main {
 .dark-link {
   border-color: #7d879a;
   color: var(--ink);
+  background: rgba(9,21,50,.035);
 }
 
 .dark-link:hover {
-  background: var(--navy);
+  background: rgba(9,21,50,.78);
   color: white;
 }
 

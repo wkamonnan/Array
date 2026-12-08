@@ -9,12 +9,12 @@
 }
 
 :root {
-  --navy: #091532;
-  --navy-soft: #12203f;
-  --gold: #c6a36b;
+  --navy: #0A142F;
+  --navy-soft: #13244A;
+  --gold: #AF8746;
   --ink: #101a35;
-  --muted: #747b8b;
-  --paper: #fff;
+  --muted: #CED0D5;
+  --paper: #FFFFFF;
   --display: 'Kompani', Georgia, serif;
   --serif: var(--display);
   --sans: 'Prompt', Arial, sans-serif;
@@ -67,9 +67,10 @@ main { width: 100%; overflow: hidden; }
 .drawer-header .brand { align-items: flex-start; }
 .drawer-close { display: inline-flex; width: 48px; height: 48px; align-items: center; justify-content: center; border: 1px solid rgba(9,21,50,.2); background: transparent; color: inherit; cursor: pointer; }
 .drawer-nav { display: flex; flex-direction: column; margin-top: clamp(42px, 8vh, 84px); }
-.drawer-nav a { display: flex; min-height: 64px; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(9,21,50,.13); color: inherit; font-size: clamp(15px, 2vw, 18px); letter-spacing: .09em; text-transform: uppercase; transition: color .2s; }
-.drawer-nav a:hover, .drawer-nav a:focus-visible { color: var(--gold); }
+.drawer-nav a { display: flex; min-height: 64px; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(9,21,50,.13); padding: 0 14px; margin: 0 -14px; color: inherit; font-size: clamp(15px, 2vw, 18px); letter-spacing: .09em; text-transform: uppercase; transition: color .2s, background-color .2s; }
+.drawer-nav a:hover, .drawer-nav a:focus-visible { background: var(--gold); color: var(--paper); }
 .drawer-nav small { color: #9a9eaa; font-size: 10px; letter-spacing: .12em; }
+.drawer-nav a:hover small, .drawer-nav a:focus-visible small { color: var(--navy); opacity: .65; }
 .drawer-language { margin-top: auto; padding-top: 24px; border-top: 1px solid rgba(9,21,50,.15); }
 .drawer-language-label { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
 .drawer-language-options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }

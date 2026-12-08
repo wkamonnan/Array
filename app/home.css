@@ -1,4 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@400;500&display=swap');
+@font-face {
+  font-family: 'Kompani';
+  src: url('/fonts/KompaniHHF.otf') format('opentype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap');
 
 :root {
   --navy: #091532;
@@ -7,13 +15,15 @@
   --ink: #101a35;
   --muted: #747b8b;
   --paper: #fff;
-  --serif: 'Playfair Display', Georgia, serif;
-  --sans: 'DM Sans', Arial, sans-serif;
+  --display: 'Kompani', Georgia, serif;
+  --serif: var(--display);
+  --sans: 'Prompt', Arial, sans-serif;
 }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; }
 img { display: block; width: 100%; }
 a { color: inherit; text-decoration: none; }
 button, input, select { font: inherit; }

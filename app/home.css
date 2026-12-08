@@ -149,8 +149,8 @@ main {
 .main-nav a {
   position: relative;
   color: currentColor;
-  font-size: 10px;
-  font-weight: 400;
+  font-size: 12px;
+  font-weight: 200;
   letter-spacing: .11em;
   text-transform: uppercase;
   white-space: nowrap;
@@ -481,13 +481,13 @@ main {
 
 .hero-brand {
   margin: 0;
-  font: clamp(72px, 10vw, 142px)/.9 var(--serif);
+  font: clamp(108px, 10vw, 112px)/.9 var(--serif);
   letter-spacing: -.04em;
 }
 
 .hero-tagline {
   margin: 16px 0 0 4px;
-  font-size: 40px;
+  font-size: clamp(28px, 2.8vw, 40px);
   font-weight: 100;
   letter-spacing: .03em;
   text-transform: uppercase;
@@ -1430,6 +1430,10 @@ main {
     bottom: 8%;
     left: 7.3%;
   }
+
+  .hero-brand {
+    font-size: clamp(108px, 10vw, 112px);
+  }
 }
 
 @media (max-width: 640px) {
@@ -1478,7 +1482,7 @@ main {
 
   .hero-tagline {
     margin-top: 10px;
-    font-size: 40px;
+    font-size: clamp(24px, 5vw, 32px);
   }
 
   .hero-cta {

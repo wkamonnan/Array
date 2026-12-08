@@ -25,13 +25,20 @@ export default function Navbar() {
     const hero = document.getElementById('top')
     if (!hero) return
 
-    const observer = new IntersectionObserver(
-      ([entry]) => setOverHero(entry.isIntersecting),
-      { threshold: 0.15 },
-    )
+    function updateHeaderStyle() {
+      const headerHeight = document.querySelector('.site-header')?.getBoundingClientRect().height ?? 80
+      setOverHero(hero.getBoundingClientRect().bottom > headerHeight)
+    }
 
-    observer.observe(hero)
-    return () => observer.disconnect()
+    const frame = window.requestAnimationFrame(updateHeaderStyle)
+    window.addEventListener('scroll', updateHeaderStyle, { passive: true })
+    window.addEventListener('resize', updateHeaderStyle)
+
+    return () => {
+      window.cancelAnimationFrame(frame)
+      window.removeEventListener('scroll', updateHeaderStyle)
+      window.removeEventListener('resize', updateHeaderStyle)
+    }
   }, [])
 
   useEffect(() => {

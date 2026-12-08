@@ -1,6 +1,7 @@
 import BrandMark from './components/BrandMark.jsx'
 import DesignCollection from './components/DesignCollection.jsx'
 import Navbar from './components/Navbar.jsx'
+import ProcessSteps from './components/ProcessSteps.jsx'
 
 function SectionEyebrow({ children }) {
   return <span className="eyebrow">{children}</span>
@@ -75,16 +76,16 @@ export default function HomePage() {
         </svg>
         <div className="service-gallery">
           <figure className="service-card service-card-tall">
-            <img className="service-card-photo" src="/home-exterior.png" alt="Architectural planning for a custom residence" />
-            <img className="service-card-sketch" src="/home-exterior.png" alt="" aria-hidden="true" />
+            <img className="service-card-photo" src="/111.png" alt="Architectural planning for a custom residence" />
+            <img className="service-card-sketch" src="/11.png" alt="" aria-hidden="true" />
           </figure>
           <figure className="service-card service-card-mid">
-            <img className="service-card-photo" src="/home-interior.png" alt="Warm contemporary interior with a floating staircase" />
-            <img className="service-card-sketch" src="/home-interior.png" alt="" aria-hidden="true" />
+            <img className="service-card-photo" src="/222.png" alt="Warm contemporary interior with a floating staircase" />
+            <img className="service-card-sketch" src="/22.png" alt="" aria-hidden="true" />
           </figure>
           <figure className="service-card service-card-tall">
-            <img className="service-card-photo" src="/home-hero.png" alt="A modern home set within a lush garden" />
-            <img className="service-card-sketch" src="/home-hero.png" alt="" aria-hidden="true" />
+            <img className="service-card-photo" src="/333.png" alt="A modern home set within a lush garden" />
+            <img className="service-card-sketch" src="/33.png" alt="" aria-hidden="true" />
           </figure>
         </div>
         <div className="service-footer">
@@ -101,15 +102,19 @@ export default function HomePage() {
       <section className="projects section-pad" id="projects">
         <div className="projects-heading">
           <div><SectionEyebrow>Our</SectionEyebrow><h2>Project</h2></div>
-          <a className="outline-link projects-cta-top" href="#contact">Explore our project <span>⟶</span></a>
+          <a className="outline-link projects-cta-top" href="#contact">Explore our project <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="currentColor" className="arrow-icon" aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+            </svg></a>
         </div>
         <div className="project-grid">
           <a className="project-card project-wide" href="#contact"><img src="/u-lux.png" alt="Contemporary U-Lux Haven home with swimming pool" /><span>U-Lux Haven</span></a>
-          <a className="project-card project-small" href="#contact"><img src="/สุขสวัสดิ์.png" alt="Modern residence in Sawasdee 43" /><span>สวัสดี 43</span></a>
+          <a className="project-card project-small" href="#contact"><img src="/สุขสวัสดิ์.png" alt="Modern residence in Sawasdee 43" /><span>สวัสดิ์ 43</span></a>
           <a className="project-card project-small project-mobile-card" href="#contact"><img src="/บางใหญ่.png" alt="Modern family home in Bang Yai" /><span>บางใหญ่</span></a>
           <a className="project-card project-wide project-low" href="#contact"><img src="/home-night.png" alt="Illuminated home in Lat Phrao 80" /><span>ลาดพร้าว 80</span></a>
         </div>
-        <a className="outline-link projects-cta" href="#contact">Explore our project <span>⟶</span></a>
+        <a className="outline-link projects-cta" href="#contact">Explore our project <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="currentColor" className="arrow-icon" aria-hidden="true">
+            <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+          </svg></a>
       </section>
 
       <section className="manifesto" id="insights">
@@ -123,10 +128,10 @@ export default function HomePage() {
       </section>
 
       <section className="living-grid section-pad">
-        <figure className="living-item living-materials"><img src="/home-exterior.png" alt="Natural stone and timber materials in a residence" /><figcaption>Thoughtful materials</figcaption></figure>
-        <figure className="living-item living-smart"><img src="/home-hero.png" alt="A connected luxury home with integrated lighting" /><figcaption>Smart innovation</figcaption></figure>
-        <figure className="living-item living-built"><img src="/home-interior.png" alt="Bespoke timber cabinetry and interior finishes" /><figcaption>Bespoke built-in</figcaption></figure>
-        <figure className="living-item living-interior"><img src="/home-interior.png" alt="Quiet, tailored living room interior" /><figcaption>Interior &amp; furniture</figcaption></figure>
+        <figure className="living-item living-materials"><img src="/1.png" alt="Natural stone and timber materials in a residence" /><figcaption>Thoughtful materials</figcaption></figure>
+        <figure className="living-item living-smart"><img src="/2.png" alt="A connected luxury home with integrated lighting" /><figcaption>Smart innovation</figcaption></figure>
+        <figure className="living-item living-built"><img src="/3.png" alt="Bespoke timber cabinetry and interior finishes" /><figcaption>Bespoke built-in</figcaption></figure>
+        <figure className="living-item living-interior"><img src="/4.png" alt="Quiet, tailored living room interior" /><figcaption>Interior &amp; furniture</figcaption></figure>
       </section>
 
       <section className="process">
@@ -134,34 +139,12 @@ export default function HomePage() {
           <source src="/video-footer.mp4" type="video/mp4" />
         </video>
         <div className="process-title"><SectionEyebrow>Working process</SectionEyebrow><h2>From vision to handover</h2></div>
-        <div className="process-steps">
-          <details className="process-step-consult">
-            <summary><small>01</small><h3>Consult</h3></summary>
-            <p className="process-step-detail">Discuss your lifestyle, needs and budget, then survey the site and assess its conditions.</p>
-            <p className="process-step-summary">Design brief &amp; site assessment</p>
-          </details>
-          <details className="process-step-design">
-            <summary><small>02</small><h3>Design</h3></summary>
-            <p className="process-step-detail">Develop the home concept, floor plans and 3D views, then refine design details and costs.</p>
-            <p className="process-step-summary">Concept, plans &amp; cost proposal</p>
-          </details>
-          <details className="process-step-build">
-            <summary><small>03</small><h3>Build</h3></summary>
-            <p className="process-step-detail">Confirm the contract and permits, then begin construction with quality and progress monitoring.</p>
-            <p className="process-step-summary">Project plan &amp; progress updates</p>
-          </details>
-          <details className="process-step-handover">
-            <summary><small>04</small><h3>Handover</h3></summary>
-            <p className="process-step-detail">Inspect and test the completed home, hand it over and provide after-sales support through ARRAY CARE.</p>
-            <p className="process-step-summary">Handover &amp; Array care</p>
-          </details>
-        </div>
+        <ProcessSteps />
       </section>
 
       <section className="contact" id="contact">
         <div className="contact-background" />
         <div className="contact-copy">
-          <SectionEyebrow>Start a conversation</SectionEyebrow>
           <h2>Let’s shape<br />what comes next.</h2>
           <p>Every home has its own story. Tell us a little about your plans, and our team will be in touch to understand your needs and explore the next steps together.</p>
         </div>
@@ -171,13 +154,20 @@ export default function HomePage() {
           <label className="form-wide">Estimated construction budget<select name="budget" defaultValue=""><option value="" disabled>Select a budget range</option><option>฿10–20 million</option><option>฿20–40 million</option><option>฿40 million+</option></select></label>
           <label className="form-wide">Construction location<select name="location" defaultValue=""><option value="" disabled>Select a location</option><option>Bangkok</option><option>Greater Bangkok</option><option>Other</option></select></label>
           <label className="form-wide">Expected project start date<select name="startDate" defaultValue=""><option value="" disabled>Select a timeframe</option><option>Within 6 months</option><option>Within 12 months</option><option>More than 12 months</option></select></label>
-          <button className="form-submit" type="button">Request a consultation <span>⟶</span></button>
+          <button className="form-submit" type="button">
+            Request a consultation
+          </button>
           <p className="privacy-note">Your information will be used to follow up about your project, in accordance with our privacy policy.</p>
         </form>
       </section>
 
       <footer className="site-footer">
-        <div className="footer-callout"><h2>Let’s bring your vision to life</h2><a href="#contact">Request a consultation ↗</a></div>
+        <div className="footer-callout"><h2>Let’s bring your vision to life</h2><a href="#contact">Request a consultation 
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="currentColor" className="arrow-icon" aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
+            </svg>
+          </a>
+        </div>
         <div className="footer-main">
           <div className="footer-brand"><BrandMark light /><p>Bespoke homes designed<br />around the way you live.</p></div>
           <div className="footer-column"><h3>Explore Array</h3><a href="#top">Home</a><a href="#about">About us</a><a href="#design">Design collection</a><a href="#projects">Our projects</a><a href="#insights">Insights</a><a href="#contact">Contact us</a></div>

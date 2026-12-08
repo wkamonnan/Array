@@ -811,7 +811,7 @@ main {
   line-height: .98;
   letter-spacing: -.04em;
   text-transform: uppercase;
-  font-family: var(--sans);
+  font-family: var(--display);
 }
 
 .design-number {
@@ -823,7 +823,7 @@ main {
 }
 
 .design-heading h3 {
-  max-width: 260px;
+  max-width: none;
   margin: 20px 0 10px;
   color: var(--gold);
   font-family: var(--sans);
@@ -1651,8 +1651,8 @@ main {
 
   .style-list button.selected {
     border-color: var(--gold);
-    background: transparent;
-    color: var(--gold);
+    background: var(--gold);
+    color: #fff;
   }
 
   .design-slide {
@@ -1862,8 +1862,8 @@ main {
 
   .style-list button.selected {
     border-color: var(--gold);
-    background: transparent;
-    color: var(--gold);
+    background: var(--gold);
+    color: #fff;
   }
 
   .design-slide {

@@ -101,14 +101,15 @@ export default function HomePage() {
       <section className="projects section-pad" id="projects">
         <div className="projects-heading">
           <div><SectionEyebrow>Our</SectionEyebrow><h2>Project</h2></div>
-          <a className="outline-link" href="#contact">Explore our project <span>⟶</span></a>
+          <a className="outline-link projects-cta-top" href="#contact">Explore our project <span>⟶</span></a>
         </div>
         <div className="project-grid">
-          <a className="project-card project-wide" href="#contact"><img src="/home-hero.png" alt="Contemporary U-Lux Haven home with swimming pool" /><span>U-Lux Haven</span></a>
-          <a className="project-card project-small" href="#contact"><img src="/home-exterior.png" alt="Modern residence in Sawasdee 43" /><span>สวัสดี 43</span></a>
-          <a className="project-card project-small project-mobile-card" href="#contact"><img src="/home-exterior.png" alt="Modern family home in Bang Yai" /><span>บางใหญ่</span></a>
+          <a className="project-card project-wide" href="#contact"><img src="/u-lux.png" alt="Contemporary U-Lux Haven home with swimming pool" /><span>U-Lux Haven</span></a>
+          <a className="project-card project-small" href="#contact"><img src="/สุขสวัสดิ์.png" alt="Modern residence in Sawasdee 43" /><span>สวัสดี 43</span></a>
+          <a className="project-card project-small project-mobile-card" href="#contact"><img src="/บางใหญ่.png" alt="Modern family home in Bang Yai" /><span>บางใหญ่</span></a>
           <a className="project-card project-wide project-low" href="#contact"><img src="/home-night.png" alt="Illuminated home in Lat Phrao 80" /><span>ลาดพร้าว 80</span></a>
         </div>
+        <a className="outline-link projects-cta" href="#contact">Explore our project <span>⟶</span></a>
       </section>
 
       <section className="manifesto" id="insights">

@@ -38,7 +38,7 @@ export default function HomePage() {
           <div className="stat"><strong>20<span>+</span></strong><small>Years of experience</small></div>
           <div className="stat"><strong>60<span>+</span></strong><small>Home designs</small></div>
           <div className="stat"><strong>10</strong><small>Homes / year</small></div>
-          <div className="stat"><strong className="stat-range">500–800</strong><small>Typical project scale (sq.m.)</small></div>
+          <div className="stat"><strong className="stat-range">500<span>–</span>800</strong><small>Typical project scale (sq.m.)</small></div>
         </div>
       </section>
 

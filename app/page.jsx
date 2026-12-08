@@ -30,7 +30,7 @@ export default function HomePage() {
         <div className="intro-story">
           <div className="intro-image" />
           <div className="intro-copy">
-            <h1>Architect-led<br />luxury home<br />builder</h1>
+            <h1>Architect-led luxury home builder</h1>
             <p>A personalized design-build approach for<br className="desktop-break" /> exceptional living.</p>
           </div>
         </div>

@@ -571,7 +571,7 @@ main {
 }
 
 .intro-image {
-  background: linear-gradient(rgba(25,34,56,.34), rgba(25,34,56,.48)), url('/home-exterior.png') 58% 50% / cover;
+  background: linear-gradient(rgba(25,34,56,.34), rgba(25,34,56,.48)), url('/architect-led.jpg') 58% 50% / cover;
   filter: grayscale(1);
   opacity: .72;
 }

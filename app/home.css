@@ -83,7 +83,10 @@ main { width: 100%; overflow: hidden; }
 .hero-tagline { margin: 16px 0 0 4px; font-size: clamp(17px, 2.3vw, 30px); font-weight: 300; letter-spacing: .03em; text-transform: uppercase; }
 .outline-link { display: inline-flex; align-items: center; justify-content: space-between; gap: 14px; border: 1px solid rgba(255,255,255,.75); padding: 10px 13px; color: #fff; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; transition: background .2s, color .2s; }
 .outline-link:hover { background: #fff; color: var(--navy); }
-.outline-link span { font-size: 15px; }
+.arrow-icon { width: 24px; height: 24px; flex: 0 0 24px; }
+.outline-link .arrow-icon, .form-submit .arrow-icon { width: 20px; height: 20px; flex-basis: 20px; }
+.design-feature .arrow-icon { width: 18px; height: 18px; flex-basis: 18px; }
+.outline-link span, .form-submit span { font-size: 15px; }
 .hero-cta { position: absolute; right: 7.3%; bottom: 14%; }
 .scroll-cue { position: absolute; bottom: 25px; left: 50%; color: white; font-size: 20px; opacity: .8; }
 

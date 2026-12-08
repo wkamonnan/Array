@@ -12,7 +12,7 @@ export default function HomePage() {
     <main>
       <Navbar />
       <section className="hero" id="top">
-        <video className="hero-video" autoPlay loop muted playsInline poster="/home-hero.png" aria-hidden="true">
+        <video className="hero-video" autoPlay loop muted playsInline preload="auto" poster="/home-hero.png" aria-hidden="true">
           <source src="/hero-video.mp4" type="video/mp4" />
         </video>
         <div className="hero-copy">

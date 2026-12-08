@@ -1,4 +1,5 @@
 import BrandMark from './components/BrandMark.jsx'
+import DesignCollection from './components/DesignCollection.jsx'
 import Navbar from './components/Navbar.jsx'
 
 function SectionEyebrow({ children }) {
@@ -42,25 +43,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="design-section" id="design">
-        <div className="design-strip" aria-hidden="true"><img src="/home-exterior.png" alt="" /></div>
-        <div className="design-content">
-          <div className="design-heading">
-            <h2>Modern<br />luxury</h2>
-            <p>ความโมเดิร์น<br />ที่ผสานความหรูหรา</p>
-          </div>
-          <a className="design-feature" href="#projects" aria-label="Explore modern luxury home projects">
-            <img src="/home-exterior.png" alt="Modern luxury home surrounded by tropical landscaping" />
-            <span>Explore this collection <b>⟶</b></span>
-          </a>
-          <ul className="style-list" aria-label="Design styles">
-            <li className="selected">Modern luxury style</li>
-            <li>Modern style</li><li>Classic style</li><li>Modern classic</li>
-            <li>Minimal style</li><li>Nordic style</li><li>Thai style</li><li>Toscana style</li>
-          </ul>
-        </div>
-        <div className="design-strip design-strip-bottom" aria-hidden="true"><img src="/home-hero.png" alt="" /></div>
-      </section>
+      <DesignCollection />
 
       <div className="full-image house-banner" role="img" aria-label="Contemporary luxury residence with a landscaped garden" />
 

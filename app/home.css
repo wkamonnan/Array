@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap');
+
 @font-face {
   font-family: 'Kompani';
   src: url('/fonts/KompaniHHF.otf') format('opentype');
@@ -5,8 +7,6 @@
   font-weight: 400;
   font-display: swap;
 }
-
-@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap');
 
 :root {
   --navy: #091532;

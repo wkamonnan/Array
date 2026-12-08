@@ -1,7 +1,6 @@
 export const designStyles = [
   {
     id: 'modern-luxury',
-    number: '01',
     title: 'Modern Luxury',
     navLabel: 'Modern Luxury Style',
     subtitle: 'Modern Design Meets Refined Luxury',
@@ -10,7 +9,6 @@ export const designStyles = [
   },
   {
     id: 'modern',
-    number: '02',
     title: 'Modern',
     navLabel: 'Modern Style',
     subtitle: 'Geometric Forms and Clean Lines',
@@ -19,7 +17,6 @@ export const designStyles = [
   },
   {
     id: 'classic',
-    number: '03',
     title: 'Classic',
     navLabel: 'Classic Style',
     subtitle: 'Timeless Elegance and Traditional Architecture',
@@ -28,7 +25,6 @@ export const designStyles = [
   },
   {
     id: 'modern-classic',
-    number: '04',
     title: 'Modern Classic',
     navLabel: 'Modern Classic Style',
     subtitle: 'Classic Elegance with a Contemporary Touch',
@@ -37,7 +33,6 @@ export const designStyles = [
   },
   {
     id: 'minimal',
-    number: '05',
     title: 'Minimal',
     navLabel: 'Minimal Style',
     subtitle: 'Simplicity Through Thoughtful Reduction',
@@ -46,7 +41,6 @@ export const designStyles = [
   },
   {
     id: 'nordic',
-    number: '06',
     title: 'Nordic',
     navLabel: 'Nordic Style',
     subtitle: 'Warmth Inspired by Nature and Natural Light',
@@ -55,7 +49,6 @@ export const designStyles = [
   },
   {
     id: 'thai',
-    number: '07',
     title: 'Thai',
     navLabel: 'Thai Style',
     subtitle: 'The Distinctive Identity of Thai Architecture',
@@ -64,7 +57,6 @@ export const designStyles = [
   },
   {
     id: 'toscana',
-    number: '08',
     title: 'Toscana',
     navLabel: 'Toscana Style',
     subtitle: 'The Timeless Charm of Italian Countryside Living',

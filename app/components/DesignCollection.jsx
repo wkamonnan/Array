@@ -21,19 +21,27 @@ export default function DesignCollection() {
             const isActive = index === activeIndex
 
             return (
-              <figure
+              <button
                 className={`design-slide design-slide-${position}`}
                 key={style.id}
-                aria-hidden={!isActive}
+                type="button"
+                aria-label={`View ${style.navLabel}`}
+                aria-pressed={isActive}
+                onClick={() => selectStyle(index)}
               >
-                <img src={style.image} alt={isActive ? style.alt : ''} />
-                {isActive && <figcaption>{style.title}</figcaption>}
-              </figure>
+                <img src={style.image} alt="" />
+                {isActive && <span className="design-slide-title">{style.title}</span>}
+                {!isActive && <span className="design-slide-action">View style ↗</span>}
+              </button>
             )
           })}
         </div>
 
-        <nav className="style-list" aria-label="Choose an architectural style">
+        <nav
+          className="style-list"
+          aria-label="Choose an architectural style"
+          style={{ '--progress-offset': `${activeIndex * 44}px` }}
+        >
           {styles.map((style, index) => (
             <button
               key={style.id}

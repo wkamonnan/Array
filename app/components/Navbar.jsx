@@ -62,6 +62,18 @@ export default function Navbar({ homePage = false }) {
   }, [])
 
   useEffect(() => {
+    function closeMenusOnDesktopResize() {
+      if (window.innerWidth > 640) {
+        setMobileOpen(false)
+        setLanguageOpen(false)
+      }
+    }
+
+    window.addEventListener('resize', closeMenusOnDesktopResize)
+    return () => window.removeEventListener('resize', closeMenusOnDesktopResize)
+  }, [])
+
+  useEffect(() => {
     if (!mobileOpen) return
 
     const menuButton = menuButtonRef.current
@@ -71,7 +83,7 @@ export default function Navbar({ homePage = false }) {
 
     return () => {
       document.body.style.overflow = previousOverflow
-      menuButton?.focus()
+      if (window.innerWidth <= 640) menuButton?.focus()
     }
   }, [mobileOpen])
 
@@ -86,7 +98,7 @@ export default function Navbar({ homePage = false }) {
   }
 
   return (
-    <header className={`site-header${overHero ? '' : ' site-header--solid'}`}>
+    <header className={`site-header${overHero ? '' : ' site-header--solid'}${mobileOpen ? ' site-header--menu-open' : ''}`}>
       <BrandMark light={overHero} href={homePage ? '/' : '#top'} />
       <nav className="main-nav" aria-label="Main navigation">
         {links.map(([label, href]) => <a href={getLinkHref(href)} key={href}>{label}</a>)}
@@ -141,7 +153,7 @@ export default function Navbar({ homePage = false }) {
           <button className="mobile-nav-backdrop" type="button" aria-label="Close navigation menu" onClick={() => setMobileOpen(false)} />
           <aside className="mobile-nav-panel" id="mobile-nav-panel" role="dialog" aria-modal="true" aria-label="Navigation menu">
             <div className="drawer-header">
-              <BrandMark />
+              <BrandMark light />
               <button className="drawer-close" ref={drawerCloseRef} type="button" aria-label="Close navigation menu" onClick={() => setMobileOpen(false)}>
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
               </button>

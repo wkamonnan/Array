@@ -1784,15 +1784,17 @@ main {
 }
 
 .about-hero {
-  height: min(64vw, 620px);
-  min-height: 430px;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 100vh;
+  min-height: 100dvh;
   position: relative;
   isolation: isolate;
   overflow: hidden;
   background: #172239;
 }
 
-.about-hero-image,
+.about-hero-slides,
 .about-since-image,
 .about-contact-image {
   position: absolute;
@@ -1802,9 +1804,32 @@ main {
   background-size: cover;
 }
 
-.about-hero-image {
-  background-image: linear-gradient(180deg, rgba(8,17,36,.24), rgba(8,17,36,.08) 55%, rgba(8,17,36,.26)), url('/pics2.png');
-  background-position: center 55%;
+.about-hero-slides {
+  overflow: hidden;
+}
+
+.about-hero-slides::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(8,17,36,.26), rgba(8,17,36,.04) 48%, rgba(8,17,36,.22));
+}
+
+.about-hero-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 55%;
+  opacity: 0;
+  transform: scale(1.025);
+  transition: opacity 1.2s ease, transform 6s ease;
+}
+
+.about-hero-slide.is-active {
+  opacity: 1;
+  transform: scale(1);
 }
 
 .about-hero-dots {
@@ -1814,17 +1839,30 @@ main {
   display: flex;
   gap: 8px;
   transform: translateX(-50%);
+  z-index: 2;
 }
 
-.about-hero-dots i {
+.about-hero-dots button {
   width: 8px;
   height: 8px;
+  padding: 0;
+  border: 0;
   border-radius: 50%;
   background: rgba(255,255,255,.72);
+  cursor: pointer;
+  transition: transform .2s ease, background-color .2s ease;
 }
 
-.about-hero-dots i:first-child {
+.about-hero-dots button.is-active {
   background: var(--gold);
+  transform: scale(1.15);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-hero-slide,
+  .about-hero-dots button {
+    transition: none;
+  }
 }
 
 .about-statement {
@@ -1848,21 +1886,18 @@ main {
 
 .about-company {
   max-width: 1280px;
-  min-height: 690px;
+  min-height: 720px;
   display: grid;
-  grid-template-columns: 1.2fr .8fr;
-  align-items: end;
-  gap: clamp(50px, 8vw, 120px);
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  gap: 16px;
   margin: 0 auto;
-  padding: 110px 5.5% 120px;
+  padding: 90px 5.5%;
 }
 
 .about-company-gallery {
-  display: grid;
-  grid-template-columns: 1.2fr .8fr;
-  grid-template-rows: 1fr 1fr;
-  gap: 6px;
-  height: 440px;
+  min-height: 100%;
+  overflow: hidden;
 }
 
 .about-company-gallery img {
@@ -1871,14 +1906,36 @@ main {
   object-fit: cover;
 }
 
-.about-company-gallery .about-company-main {
-  grid-row: 1 / 3;
-  object-position: center;
+.about-company-main {
+  object-position: center 48%;
+}
+
+.about-company-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 34px;
+  padding: 0 0 4px;
+}
+
+.about-company-details {
+  height: 300px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  overflow: hidden;
+}
+
+.about-company-details img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .about-company-copy {
-  max-width: 410px;
-  padding-bottom: 6px;
+  max-width: 620px;
+  align-self: center;
+  padding: 0 5%;
 }
 
 .about-eyebrow {
@@ -2211,7 +2268,14 @@ main {
   }
 
   .about-company-gallery {
-    height: min(58vw, 430px);
+    height: 58vw;
+    min-height: 390px;
+    max-height: 560px;
+  }
+
+  .about-company-details {
+    height: min(38vw, 300px);
+    min-height: 220px;
   }
 
   .about-company-copy {
@@ -2248,9 +2312,8 @@ main {
 
 @media (max-width: 600px) {
   .about-hero {
-    height: 72vh;
-    height: 72dvh;
-    min-height: 460px;
+    min-height: 100vh;
+    min-height: 100dvh;
   }
 
   .about-statement {
@@ -2268,7 +2331,22 @@ main {
 
   .about-company-gallery {
     height: 300px;
+    min-height: 0;
     gap: 4px;
+  }
+
+  .about-company-details {
+    height: 190px;
+    min-height: 0;
+    gap: 4px;
+  }
+
+  .about-company-side {
+    gap: 25px;
+  }
+
+  .about-company-copy {
+    padding: 0 2%;
   }
 
   .about-company-copy h1 {

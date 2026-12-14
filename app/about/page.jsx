@@ -1,5 +1,6 @@
 import Navbar from '../components/Navbar.jsx'
 import Footer from '../components/Footer.jsx'
+import AboutHeroCarousel from '../components/AboutHeroCarousel.jsx'
 
 export const metadata = {
   title: 'About Array | Array Home Builder',
@@ -16,9 +17,8 @@ export default function AboutPage() {
   return (
     <main className="about-page">
       <section className="about-hero" id="top" aria-label="About Array">
-        <div className="about-hero-image" />
+        <AboutHeroCarousel />
         <Navbar homePage />
-        <div className="about-hero-dots" aria-hidden="true"><i /><i /><i /><i /></div>
       </section>
 
       <section className="about-statement">
@@ -27,14 +27,18 @@ export default function AboutPage() {
 
       <section className="about-company" id="about">
         <div className="about-company-gallery">
-          <img className="about-company-main" src="/home-interior.png" alt="Carefully considered interior materials" />
-          <img src="/home-exterior.png" alt="Contemporary residence surrounded by greenery" />
-          <img src="/pics1.png" alt="Modern home at dusk" />
+          <img className="about-company-main" src="/about-who-main.jpg" alt="Sculptural staircase and warm contemporary living space" />
         </div>
-        <div className="about-company-copy">
-          <span className="about-eyebrow">Who we are</span>
-          <h1>Array Construction Co., Ltd.</h1>
-          <p>A residential design and construction company specializing in bespoke homes. We bring architectural design, interior design, and construction together to deliver complete residential solutions.</p>
+        <div className="about-company-side">
+          <div className="about-company-details">
+            <img src="/about-who-detail-1.jpg" alt="Sunlit modern minimalist lobby" />
+            <img src="/about-who-detail-2.jpg" alt="Warm wood-panelled interior corridor" />
+          </div>
+          <div className="about-company-copy">
+            <span className="about-eyebrow">Who we are</span>
+            <h1>Array Construction Co., Ltd.</h1>
+            <p>A residential design and construction company specializing in bespoke homes. We bring architectural design, interior design, and construction together to deliver complete residential solutions.</p>
+          </div>
         </div>
       </section>
 

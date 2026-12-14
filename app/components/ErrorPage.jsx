@@ -1,6 +1,3 @@
-import Navbar from './Navbar.jsx'
-import Footer from './Footer.jsx'
-
 export default function ErrorPage({
   status,
   title,
@@ -13,7 +10,6 @@ export default function ErrorPage({
     <main className="error-page">
       <section className="error-hero" id="top">
         <div className="error-background" aria-hidden="true" />
-        <Navbar homePage />
         <div className="error-content">
           <p className="error-code">{status}</p>
           <div className="error-copy-glass">
@@ -31,7 +27,7 @@ export default function ErrorPage({
           )}
         </div>
       </section>
-      <Footer homePage />
+
     </main>
   )
 }

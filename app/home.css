@@ -469,6 +469,11 @@ main {
   pointer-events: none;
 }
 
+.site-header.site-header--menu-open {
+  border-color: transparent;
+  background: transparent;
+}
+
 .drawer-language-options small {
   font-size: 10px;
   letter-spacing: .1em;
@@ -2762,7 +2767,7 @@ main {
   }
 
   .hero-brand {
-    font-size: clamp(66px, 20vw, 100px);
+    font-size: clamp(24px, 12vw, 44px);
   }
 
   .hero-tagline {
@@ -2960,7 +2965,7 @@ main {
   }
 
   .section-intro h2, .projects-heading h2 {
-    font-size: 58px;
+    font-size: clamp(24px, 9vw, 44px);
   }
 
   .section-intro > p {
@@ -3545,7 +3550,7 @@ main {
   }
 
   .manifesto h2 {
-    font-size: 58px;
+    font-size: clamp(16px, 6vw, 24px);
   }
 }
 

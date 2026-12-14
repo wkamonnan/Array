@@ -12,7 +12,7 @@ const links = [
   ['Contact us', '#contact'],
 ]
 
-export default function Navbar() {
+export default function Navbar({ homePage = false }) {
   const [overHero, setOverHero] = useState(true)
   const [language, setLanguage] = useState('EN')
   const [languageOpen, setLanguageOpen] = useState(false)
@@ -82,9 +82,9 @@ export default function Navbar() {
 
   return (
     <header className={`site-header${overHero ? '' : ' site-header--solid'}`}>
-      <BrandMark light={overHero} />
+      <BrandMark light={overHero} href={homePage ? '/' : '#top'} />
       <nav className="main-nav" aria-label="Main navigation">
-        {links.map(([label, href]) => <a href={href} key={href}>{label}</a>)}
+        {links.map(([label, href]) => <a href={homePage ? `/${href}` : href} key={href}>{label}</a>)}
       </nav>
       <div className="language-control desktop-language" ref={languageRef}>
         <button
@@ -143,7 +143,7 @@ export default function Navbar() {
             </div>
             <nav className="drawer-nav" aria-label="Main navigation">
               {links.map(([label, href], index) => (
-                <a href={href} key={href} onClick={() => setMobileOpen(false)}>
+                <a href={homePage ? `/${href}` : href} key={href} onClick={() => setMobileOpen(false)}>
                   <span>{label}</span><small>0{index + 1}</small>
                 </a>
               ))}

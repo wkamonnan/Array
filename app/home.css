@@ -1686,8 +1686,8 @@ main {
   position: absolute;
   z-index: -2;
   inset: -12px;
-  background: url('/home-exterior.png') center 48% / cover no-repeat;
-  filter: grayscale(1) blur(3px);
+  background: url('/error-building.jpg') center 48% / cover no-repeat;
+  filter: grayscale(1) blur(1.5px);
   transform: scale(1.025);
 }
 
@@ -1707,58 +1707,74 @@ main {
 }
 
 .error-code {
-  margin: 0;
-  color: transparent;
-  -webkit-text-stroke: 1px rgba(255,255,255,.9);
+  width: fit-content;
+  margin: 0 auto;
+  padding: 0 0 6px;
+  color: rgba(255,255,255,.015);
+  -webkit-text-fill-color: rgba(255,255,255,.015);
+  -webkit-text-stroke: .75px rgba(255,255,255,.50);
   font-family: var(--display);
   font-size: clamp(120px, 15vw, 210px);
   line-height: .95;
   letter-spacing: .015em;
+  text-shadow: 0 1px 2px rgba(255,255,255,.22), 0 2px 4px rgba(10,20,47,.35);
+}
+
+.error-copy-glass {
+  width: fit-content;
+  max-width: 100%;
+  margin: 12px auto 0;
 }
 
 .error-content h1 {
-  margin: 5px 0 3px;
-  color: rgba(255,255,255,.9);
+  margin: 0 0 3px;
+  color: rgba(255,255,255,.015);
+  -webkit-text-fill-color: rgba(255,255,255,.015);
   font-family: var(--sans);
   font-size: clamp(25px, 3vw, 39px);
   font-weight: 300;
   letter-spacing: .025em;
+  -webkit-text-stroke: .55px rgba(255,255,255,.72);
+  text-shadow: 0 1px 2px rgba(255,255,255,.2), 0 2px 4px rgba(10,20,47,.48);
 }
 
 .error-description {
   margin: 0 auto;
-  color: rgba(255,255,255,.76);
+  color: rgba(255,255,255,.58);
   font-size: clamp(13px, 1.2vw, 16px);
   font-weight: 300;
+  text-shadow: 0 1px 3px rgba(10,20,47,.6);
 }
 
 .error-action {
-  min-width: 255px;
-  min-height: 44px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 15px;
+  gap: 14px;
   margin-top: 46px;
-  padding: 9px 20px;
   border: 1px solid rgba(255,255,255,.75);
   border-radius: 0;
+  padding: 10px 13px;
   color: #fff;
-  background: transparent;
-  font-size: 14px;
-  font-weight: 300;
+  background: rgba(10,20,47,.12);
+  -webkit-backdrop-filter: blur(3px) saturate(150%);
+  backdrop-filter: blur(3px) saturate(150%);
+  font-size: 12px;
+  font-weight: 200;
+  letter-spacing: .08em;
   text-transform: uppercase;
   cursor: pointer;
-  transition: background .2s ease, color .2s ease;
+  transition: background-color .2s, color .2s, border-color .2s;
 }
 
 .error-action:hover, .error-action:focus-visible {
-  color: #10131a;
-  background: #fff;
+  background: rgba(175,135,70,.72);
+  color: var(--paper);
+  border-color: rgba(175,135,70,.9);
 }
 
 .error-action span {
-  font-size: 23px;
+  font-size: 15px;
   line-height: 1;
 }
 
@@ -1772,6 +1788,10 @@ main {
 
   .error-content {
     margin-top: 52px;
+  }
+
+  .error-copy-glass {
+    padding: 0;
   }
 
   .error-code {

@@ -16,8 +16,10 @@ export default function ErrorPage({
         <Navbar homePage />
         <div className="error-content">
           <p className="error-code">{status}</p>
-          <h1>{title}</h1>
-          <p className="error-description">{description}</p>
+          <div className="error-copy-glass">
+            <h1>{title}</h1>
+            <p className="error-description">{description}</p>
+          </div>
           {onAction ? (
             <button className="error-action" type="button" onClick={onAction}>
               {actionLabel}<span aria-hidden="true">→</span>

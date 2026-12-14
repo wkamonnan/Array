@@ -60,8 +60,10 @@ main {
 }
 
 .hero {
-  min-height: 680px;
-  height: min(100vh, 900px);
+  min-height: 100vh;
+  min-height: 100dvh;
+  height: 100vh;
+  height: 100dvh;
   position: relative;
   color: #fff;
   isolation: isolate;
@@ -1887,9 +1889,11 @@ main {
 
 @media (max-width: 640px) {
   .hero {
-    min-height: 680px;
-    height: 90svh;
-    max-height: 820px;
+    min-height: 100vh;
+    min-height: 100dvh;
+    height: 100vh;
+    height: 100dvh;
+    max-height: none;
   }
 
   .hero-video {

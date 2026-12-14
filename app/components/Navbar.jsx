@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react'
 import BrandMark from './BrandMark.jsx'
 
 const links = [
-  ['About us', '#about'],
+  ['About us', '/about'],
   ['Services', '#services'],
   ['Design collection', '#design'],
   ['Our projects', '#projects'],
@@ -80,11 +80,16 @@ export default function Navbar({ homePage = false }) {
     setLanguageOpen(false)
   }
 
+  function getLinkHref(href) {
+    if (href.startsWith('/')) return href
+    return homePage ? `/${href}` : href
+  }
+
   return (
     <header className={`site-header${overHero ? '' : ' site-header--solid'}`}>
       <BrandMark light={overHero} href={homePage ? '/' : '#top'} />
       <nav className="main-nav" aria-label="Main navigation">
-        {links.map(([label, href]) => <a href={homePage ? `/${href}` : href} key={href}>{label}</a>)}
+        {links.map(([label, href]) => <a href={getLinkHref(href)} key={href}>{label}</a>)}
       </nav>
       <div className="language-control desktop-language" ref={languageRef}>
         <button
@@ -143,7 +148,7 @@ export default function Navbar({ homePage = false }) {
             </div>
             <nav className="drawer-nav" aria-label="Main navigation">
               {links.map(([label, href], index) => (
-                <a href={homePage ? `/${href}` : href} key={href} onClick={() => setMobileOpen(false)}>
+                <a href={getLinkHref(href)} key={href} onClick={() => setMobileOpen(false)}>
                   <span>{label}</span><small>0{index + 1}</small>
                 </a>
               ))}

@@ -16,7 +16,7 @@ export default function Footer({ homePage = false }) {
       </div>
       <div className="footer-main">
         <div className="footer-brand"><BrandMark light href={homePage ? '/' : '#top'} /><p>Bespoke homes designed<br />around the way you live.</p></div>
-        <div className="footer-column"><h3>Explore Array</h3><a href={homePage ? '/' : '#top'}>Home</a><a href={sectionLink('about')}>About us</a><a href={sectionLink('design')}>Design collection</a><a href={sectionLink('projects')}>Our projects</a><a href={sectionLink('insights')}>Insights</a><a href={sectionLink('contact')}>Contact us</a></div>
+        <div className="footer-column"><h3>Explore Array</h3><a href={homePage ? '/' : '#top'}>Home</a><a href="/about">About us</a><a href={sectionLink('design')}>Design collection</a><a href={sectionLink('projects')}>Our projects</a><a href={sectionLink('insights')}>Insights</a><a href={sectionLink('contact')}>Contact us</a></div>
         <div className="footer-column"><h3>Our services</h3><a href={sectionLink('services')}>Architectural design</a><a href={sectionLink('services')}>Design &amp; build</a><a href={sectionLink('services')}>Interior design</a><a href={sectionLink('services')}>Interior &amp; construction</a></div>
         <div className="footer-column footer-contact"><h3>Contact</h3><a href="tel:+66941268788">094-612-8788</a><a href="tel:+662541541">02-541-541</a><p>410/46–50 Soi Ratchadaphisek 24,<br />Sam Sen Nok, Huai Khwang,<br />Bangkok 10310, Thailand</p><p>Monday–Saturday, 09:00–17:00</p></div>
       </div>

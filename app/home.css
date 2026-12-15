@@ -3156,6 +3156,12 @@ main {
     padding: 42px 7% 32px;
   }
 
+  .process::after {
+    background:
+      linear-gradient(rgba(10, 20, 47, .5), rgba(10, 20, 47, .5)),
+      linear-gradient(180deg, rgba(12,24,42,.42), rgba(7,14,29,.32) 52%, rgba(7,15,29,.85));
+  }
+
   .process-title h2 {
     font-size: 26px;
   }

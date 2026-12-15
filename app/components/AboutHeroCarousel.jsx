@@ -25,20 +25,20 @@ export default function AboutHeroCarousel() {
 
   return (
     <>
-      <div className="absolute inset-0" aria-hidden="true">
+      <div className="about-hero-slides" aria-hidden="true">
         {slides.map((src, index) => (
           <img
-            className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 motion-reduce:transition-none ${activeSlide === index ? 'opacity-100' : 'opacity-0'}`}
+            className={`about-hero-slide${activeSlide === index ? ' is-active' : ''}`}
             src={src}
             alt=""
             key={src}
           />
         ))}
       </div>
-      <div className="absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 gap-2" role="group" aria-label="Choose hero image">
+      <div className="about-hero-dots" role="group" aria-label="Choose hero image">
         {slides.map((src, index) => (
           <button
-            className={`h-2 w-2 rounded-full border border-white transition-colors ${activeSlide === index ? 'bg-white' : 'bg-white/30'}`}
+            className={activeSlide === index ? 'is-active' : ''}
             type="button"
             aria-label={`Show hero image ${index + 1}`}
             aria-pressed={activeSlide === index}

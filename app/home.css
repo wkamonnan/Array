@@ -3519,6 +3519,12 @@ main {
     min-height: 0;
   }
 
+  .form-submit {
+    border-color: var(--gold);
+    color: white;
+    background: var(--gold);
+  }
+
   .process {
     min-height: 0;
     justify-content: flex-start;

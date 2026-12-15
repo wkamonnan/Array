@@ -115,7 +115,6 @@ main {
 
 .floating-socials__link:hover,
 .floating-socials__link:focus-visible {
-  transform: translateX(-3px);
   background: rgba(191,159,107,.94);
 }
 
@@ -129,6 +128,10 @@ main {
   height: 18px;
   stroke: currentColor;
   stroke-width: 1.8;
+}
+
+.floating-socials__link svg.bi-tiktok {
+  stroke: none;
 }
 
 .floating-socials__line-mark {

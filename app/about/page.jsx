@@ -18,8 +18,8 @@ export default function AboutPage() {
     <main className="about-page">
       <section className="about-hero" id="top" aria-label="About Array">
         <AboutHeroCarousel />
-        <Navbar homePage />
       </section>
+      <Navbar homePage />
 
       <section className="about-statement">
         <p>A home is a reflection of who you are<br />shaped by your individuality, aspirations, and the way you live.</p>
@@ -50,20 +50,19 @@ export default function AboutPage() {
       <section className="about-philosophy">
         <div className="about-philosophy-copy">
           <h2>Our <span>philosophy</span></h2>
-          <img src="/2.png" alt="A selection of interior materials and finishes" />
+          <img src="/philosophy1.jpg" alt="A selection of interior materials and finishes" />
           <p>Rooted in the idea of art for living, we believe every home should reflect the individuality and lifestyle of its owner. Through bespoke architecture and integrated interior design, we create spaces that bring each person’s vision to life.</p>
         </div>
-        <img className="about-philosophy-main" src="/pics2.png" alt="Warm contemporary living space" />
+        <img className="about-philosophy-main" src="/philosophy2.jpg" alt="Warm contemporary living space" />
       </section>
 
       <section className="about-expertise">
         <div className="about-expertise-gallery">
-          <figure><img src="/architect-led.jpg" alt="Modern architectural facade" /><figcaption>Design with purpose</figcaption></figure>
-          <figure><img src="/111.png" alt="Architectural concept and residence" /><figcaption>One vision, complete house</figcaption></figure>
-          <figure><img src="/333.png" alt="Construction project detail" /><figcaption>Personalized living</figcaption></figure>
+          <figure><img src="/design1.jpg" alt="Modern architectural facade" /><figcaption>Design with purpose</figcaption></figure>
+          <figure><img src="/design2.jpg" alt="Architectural concept and residence" /><figcaption>One vision, complete house</figcaption></figure>
+          <figure><img src="/design3.jpg" alt="Construction project detail" /><figcaption>Personalized living</figcaption></figure>
         </div>
         <div className="about-expertise-copy">
-          <span className="about-eyebrow">The Array approach</span>
           <h2>Expertise in<br />every detail</h2>
           <p>From the first architectural concept to the final construction, Array brings together design expertise and construction knowledge to deliver a seamless home-building experience.</p>
         </div>

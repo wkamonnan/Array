@@ -74,9 +74,9 @@ export default function AboutPage() {
         <p>Every home deserves close attention.</p>
       </section>
 
-      <section className="about-materials" aria-label="A considered design process">
-        <img src="/home-interior.png" alt="Interior finishes considered for a residential project" />
-      </section>
+      <video className="about-materials" aria-label="A considered design process"  autoPlay loop muted playsInline aria-hidden="true">
+        <source src="/interior.mp4" alt="Interior finishes considered for a residential project" />
+      </video>
 
       <section className="about-team">
         <header className="about-team-heading">
@@ -86,8 +86,8 @@ export default function AboutPage() {
         <div className="about-founder">
           <img src="/home-exterior.png" alt="A contemporary residence designed by Array" />
           <div>
-            <span className="about-eyebrow">Architect &amp; Founder</span>
             <h3>Prinya Thanathirakul</h3>
+            <span className="about-eyebrow">Architect &amp; Founder</span>
             <p>With over 20 years of experience in residential architecture and construction, our founder established Array Construction in 2004. Guided by architectural expertise, he leads the company’s approach to creating homes that balance aesthetics, functionality, budget, and construction quality.</p>
           </div>
         </div>

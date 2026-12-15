@@ -66,23 +66,51 @@ main {
   bottom: calc(22px + env(safe-area-inset-bottom, 0px));
   display: flex;
   flex-direction: column;
-  gap: 9px;
+  gap: 7px;
+}
+
+.floating-socials__menu {
+  display: flex;
+  max-height: 0;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: -7px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: max-height .25s ease, opacity .2s ease, transform .2s ease;
+}
+
+.floating-socials__menu.is-expanded {
+  max-height: 160px;
+  margin-top: 0;
+  margin-bottom: 0;
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
 }
 
 .floating-socials__link {
   display: grid;
-  width: 44px;
-  height: 44px;
+  width: 38px;
+  height: 38px;
   place-items: center;
-  border: 1px solid rgba(255,255,255,.38);
+  border: 1px solid rgba(255,255,255,.48);
   border-radius: 50%;
   color: #fff;
-  background: rgba(10,20,47,.78);
-  box-shadow: 0 3px 14px rgba(0,0,0,.2);
+  background: rgba(10,20,47,.4);
+  box-shadow: 0 3px 14px rgba(0,0,0,.16);
   text-decoration: none;
   transition: transform .2s ease, background-color .2s ease;
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(14px) saturate(145%);
+  backdrop-filter: blur(14px) saturate(145%);
+}
+
+.floating-socials__toggle {
+  padding: 0;
+  cursor: pointer;
+  appearance: none;
 }
 
 .floating-socials__link:hover,
@@ -97,33 +125,61 @@ main {
 }
 
 .floating-socials__link svg {
-  width: 21px;
-  height: 21px;
+  width: 18px;
+  height: 18px;
   stroke: currentColor;
   stroke-width: 1.8;
 }
 
 .floating-socials__line-mark {
-  font-size: 9px;
+  font-size: 8px;
   font-weight: 600;
   letter-spacing: -.04em;
+}
+
+.floating-socials__facebook-mark {
+  margin-top: 5px;
+  font-family: Arial, sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.floating-socials__tiktok-mark {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.floating-socials__instagram-dot {
+  fill: currentColor;
+  stroke: none;
 }
 
 @media (max-width: 640px) {
   .floating-socials {
     right: 12px;
     bottom: calc(14px + env(safe-area-inset-bottom, 0px));
-    gap: 7px;
+    gap: 6px;
   }
 
   .floating-socials__link {
-    width: 40px;
-    height: 40px;
+    width: 36px;
+    height: 36px;
+  }
+
+  .floating-socials__menu {
+    gap: 6px;
+    margin-bottom: -6px;
+  }
+
+  .floating-socials__menu.is-expanded {
+    margin-top: 0;
+    margin-bottom: 0;
   }
 
   .floating-socials__link svg {
-    width: 19px;
-    height: 19px;
+    width: 16px;
+    height: 16px;
   }
 }
 

@@ -1,4 +1,4 @@
-import './home.css'
+import './globals.css'
 import FloatingSocials from './components/FloatingSocials.jsx'
 
 export const metadata = {

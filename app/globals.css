@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap');
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Kompani';
+  src: url('/fonts/KompaniHHF.otf') format('opentype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: 'Prompt', Arial, sans-serif;
+  --font-display: 'Kompani', Georgia, serif;
+  --color-array-navy: #0A142F;
+  --color-array-navy-soft: #13244A;
+  --color-array-gold: #BF9F6B;
+  --color-array-ink: #101a35;
+  --color-array-muted: #CED0D5;
+}
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: white; color: #101a35; font-family: 'Prompt', Arial, sans-serif; }
+  h1, h2, h3 { font-family: 'Kompani', Georgia, serif; font-weight: 400; }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; text-decoration: none; }
+  button, input, select { font: inherit; }
+}

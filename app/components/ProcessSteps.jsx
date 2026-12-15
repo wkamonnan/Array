@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 
 const steps = [
   {
@@ -36,38 +36,21 @@ const steps = [
 export default function ProcessSteps() {
   const [openStep, setOpenStep] = useState(null)
 
-  useEffect(() => {
-    const syncWithSidebar = () => {
-      const menuToggle = document.querySelector('.menu-toggle')
-      const processSection = document.querySelector('.process')
-      const sidebarMode = menuToggle && getComputedStyle(menuToggle).display !== 'none'
-
-      processSection?.classList.toggle('process--responsive', Boolean(sidebarMode))
-    }
-
-    syncWithSidebar()
-    window.addEventListener('resize', syncWithSidebar)
-    return () => {
-      window.removeEventListener('resize', syncWithSidebar)
-      document.querySelector('.process')?.classList.remove('process--responsive')
-    }
-  }, [])
-
   return (
-    <div className="process-steps">
+    <div className="relative z-10 mx-auto grid w-full max-w-6xl grid-cols-1 px-6 md:grid-cols-2 xl:grid-cols-4">
       {steps.map((step, index) => (
-        <article className={`process-step process-step-${step.id}${openStep === index ? ' is-open' : ''}`} key={step.id}>
+        <article className={`border-t border-white/60 px-2 py-6 md:px-5 md:py-8 ${openStep === index ? 'bg-array-navy/20' : ''}`} key={step.id}>
           <button
-            className="process-step-trigger"
+            className="grid w-full grid-cols-[2.5rem_1fr] items-center gap-4 text-left text-white"
             type="button"
             aria-expanded={openStep === index}
             onClick={() => setOpenStep(openStep === index ? null : index)}
           >
-            <small>{step.number}</small>
-            <h3>{step.title}</h3>
+            <small className="text-array-gold">{step.number}</small>
+            <h3 className="text-2xl uppercase md:text-3xl">{step.title}</h3>
           </button>
-          <p className="process-step-detail">{step.detail}</p>
-          <p className="process-step-summary">{step.summary}</p>
+          <p className={`ml-14 mt-3 text-sm leading-6 text-white/75 ${openStep === index ? 'block' : 'hidden'}`}>{step.detail}</p>
+          <p className="ml-14 mt-3 text-sm tracking-wide text-array-gold md:text-base">{step.summary}</p>
         </article>
       ))}
     </div>

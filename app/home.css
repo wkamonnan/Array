@@ -11,7 +11,7 @@
 :root {
   --navy: #0A142F;
   --navy-soft: #13244A;
-  --gold: #AF8746;
+  --gold: #BF9F6B;
   --ink: #101a35;
   --muted: #CED0D5;
   --paper: #FFFFFF;
@@ -1897,7 +1897,7 @@ main {
   min-height: 200px;
   display: grid;
   place-items: center;
-  padding: 42px 7%;
+  padding: 128px 7%;
   color: var(--gold);
   background: var(--navy);
   text-align: center;
@@ -2346,7 +2346,7 @@ main {
 
   .about-statement {
     min-height: 165px;
-    padding: 34px 7%;
+    padding: 64px 7%;
   }
 
   .about-statement p {

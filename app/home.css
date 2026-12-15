@@ -59,6 +59,74 @@ main {
   overflow: hidden;
 }
 
+.floating-socials {
+  position: fixed;
+  z-index: 100;
+  right: 22px;
+  bottom: calc(22px + env(safe-area-inset-bottom, 0px));
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.floating-socials__link {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid rgba(255,255,255,.38);
+  border-radius: 50%;
+  color: #fff;
+  background: rgba(10,20,47,.78);
+  box-shadow: 0 3px 14px rgba(0,0,0,.2);
+  text-decoration: none;
+  transition: transform .2s ease, background-color .2s ease;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.floating-socials__link:hover,
+.floating-socials__link:focus-visible {
+  transform: translateX(-3px);
+  background: rgba(191,159,107,.94);
+}
+
+.floating-socials__link:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.floating-socials__link svg {
+  width: 21px;
+  height: 21px;
+  stroke: currentColor;
+  stroke-width: 1.8;
+}
+
+.floating-socials__line-mark {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: -.04em;
+}
+
+@media (max-width: 640px) {
+  .floating-socials {
+    right: 12px;
+    bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+    gap: 7px;
+  }
+
+  .floating-socials__link {
+    width: 40px;
+    height: 40px;
+  }
+
+  .floating-socials__link svg {
+    width: 19px;
+    height: 19px;
+  }
+}
+
 .hero {
   min-height: 100vh;
   min-height: 100dvh;

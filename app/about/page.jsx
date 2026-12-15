@@ -35,7 +35,6 @@ export default function AboutPage() {
             <img src="/about-who-detail-2.jpg" alt="Warm wood-panelled interior corridor" />
           </div>
           <div className="about-company-copy">
-            <span className="about-eyebrow">Who we are</span>
             <h1>Array Construction Co., Ltd.</h1>
             <p>A residential design and construction company specializing in bespoke homes. We bring architectural design, interior design, and construction together to deliver complete residential solutions.</p>
           </div>
@@ -84,7 +83,7 @@ export default function AboutPage() {
           <p>We take on a limited number of homes each year, allowing our team to stay closely involved in every project and give each home the attention it deserves.</p>
         </header>
         <div className="about-founder">
-          <img src="/home-exterior.png" alt="A contemporary residence designed by Array" />
+          <img src="/founder.webp" alt="Array founder Prinya Thanathirakul" />
           <div>
             <h3>Prinya Thanathirakul</h3>
             <span className="about-eyebrow">Architect &amp; Founder</span>

@@ -59,7 +59,7 @@ export default function AboutPage() {
       <section className="about-expertise">
         <div className="about-expertise-gallery">
           <figure><img src="/design1.jpg" alt="Modern architectural facade" /><figcaption>Design with purpose</figcaption></figure>
-          <figure><img src="/design2.jpg" alt="Architectural concept and residence" /><figcaption>One vision, complete house</figcaption></figure>
+          <figure><img src="/design2.jpg" alt="Architectural concept and residence" /><figcaption>One vision, <br /> complete house</figcaption></figure>
           <figure><img src="/design3.jpg" alt="Construction project detail" /><figcaption>Personalized living</figcaption></figure>
         </div>
         <div className="about-expertise-copy">

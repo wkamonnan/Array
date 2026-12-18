@@ -11,13 +11,32 @@
 :root {
   --navy: #0A142F;
   --navy-soft: #13244A;
-  --gold: #BF9F6B;
   --ink: #101a35;
   --muted: #CED0D5;
-  --paper: #FFFFFF;
   --display: 'Kompani', Georgia, serif;
   --serif: var(--display);
   --sans: 'Prompt', Arial, sans-serif;
+
+  --bg-canvas: #F5F5F5;
+  --bg-white: #FFFFFF;
+  --bg-gray: #CED0D5;
+  --bg-navy: #0A142F;
+
+  --gold: #BF9F6B;
+  --gold-hover: #AF8746;
+  --gold-active: #8C6C38;
+  --disabled: #CCCCCC;
+
+  --theme-muted1: #F2F1EF;
+  --theme-muted2: #EEE9E3;
+  --theme-muted3: #F5F4F2;
+  --theme-dark-navy: #111624;
+
+  --text-heading: #0A142F;
+  --text-body: #3B4359;
+  --text-muted: #6C7282;
+  --text-onimage: #FFFFFF;
+
 }
 
 * {

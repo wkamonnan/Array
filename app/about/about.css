@@ -89,9 +89,9 @@
   min-height: 200px;
   display: grid;
   place-items: center;
-  padding: 128px 7%;
+  padding: 128px 104px;
   color: var(--gold);
-  background: var(--navy);
+  background: var(--bg-navy);
   text-align: center;
   text-transform: uppercase;
 }
@@ -99,9 +99,8 @@
 .about-statement p {
   margin: 0;
   font-family: var(--display);
-  font-size: clamp(15px, 1.5vw, 21px);
-  line-height: 1.65;
-  letter-spacing: .035em;
+  font-size: 18px;
+  line-height: 30px;
 }
 
 .about-company {
@@ -112,7 +111,7 @@
   align-items: stretch;
   gap: 6px;
   margin: 0 auto;
-  padding: 90px 5.5%;
+  padding: 128px 104px;
 }
 
 .about-company-gallery {
@@ -155,6 +154,7 @@
 .about-company-copy {
   max-width: 620px;
   align-self: center;
+  padding-left: 15%;
 }
 
 .about-eyebrow {
@@ -165,12 +165,12 @@
 }
 
 .about-company-copy h1 {
-  margin: 12px 0 18px;
-  color: var(--navy);
-  font-size: clamp(16px, 2.5vw, 24px);
-  line-height: 1.2;
+  color: var(--text-heading);
+  margin: 0px 0px 16px 0px;
+  font-size: 24px;
+  line-height: 34px;
   text-transform: uppercase;
-  margin-left: 6rem;
+  text-align: right;
 }
 
 .about-company-copy p,
@@ -178,13 +178,13 @@
 .about-expertise-copy p,
 .about-founder p {
   margin: 0;
-  color: #41495c;
+  color: var(--text-body);
   font-size: 18px;
   line-height: 30px;
   text-transform: lowercase;
   text-align: justify;
-  margin-left: 6rem;
 }
+
 
 .about-since {
   min-height: 440px;
@@ -218,14 +218,12 @@
 }
 
 .about-philosophy {
-  max-width: 1280px;
   min-height: 760px;
   display: grid;
   grid-template-columns: 1fr .9fr;
   align-items: center;
-  gap: 8%;
-  margin: 0 auto;
-  padding: 110px 8%;
+  gap: 96px;
+  padding: 128px 104px 128px 104px;
 }
 
 .about-philosophy-copy {
@@ -234,9 +232,9 @@
 
 .about-philosophy-copy h2,
 .about-team-heading h2 {
-  margin: 0 0 28px;
-  color: var(--navy);
-  font-size: clamp(27px, 3vw, 38px);
+  margin: 0 0 16px;
+  color: var(--text-heading);
+  font-size: 36px;
   text-transform: uppercase;
 }
 
@@ -247,6 +245,7 @@
 
 .about-philosophy-copy > img {
   width: min(54%, 240px);
+  max-height: 300px;
   aspect-ratio: .78;
   margin: 0 auto 24px;
   object-fit: cover;
@@ -262,12 +261,12 @@
   display: grid;
   grid-template-columns: 1.2fr .8fr;
   min-height: 520px;
-  color: #fff;
-  background: var(--navy);
+  color: var(--text-onimage);
+  background: var(--bg-navy);
 }
 
 .about-expertise-gallery {
-  min-height: 520px;
+  min-height: 660px;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   overflow: hidden;
@@ -303,8 +302,8 @@
   right: 12px;
   bottom: auto;
   left: 12px;
-  color: #fff;
-  font-size: 11px;
+  color: var(--text-onimage);
+  font-size: 14px;
   font-style: italic;
   text-align: center;
   text-transform: lowercase;
@@ -313,8 +312,7 @@
 
 .about-expertise-copy {
   align-self: center;
-  max-width: 470px;
-  padding: 70px clamp(40px, 7vw, 110px);
+  padding: 128px 36px 128px 72px;
 }
 
 .about-expertise-copy .about-eyebrow {
@@ -330,7 +328,7 @@
 }
 
 .about-expertise-copy p {
-  text-align: center;
+  text-align: justify;
   color: rgba(255,255,255,.76);
 }
 
@@ -340,18 +338,18 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 60px  7%;
+  padding: 128px 104px;
   text-align: center;
 }
 
 .about-capacity span {
-  color: #596176;
+  color: var( --text-body);
   font-size: 14px;
   text-transform: lowercase;
 }
 
 .about-capacity p {
-  color: #596176;
+  color: var(--text-body);
   font-size: 18px;
   text-transform: lowercase;
 }
@@ -360,7 +358,7 @@
   margin: 16px 0;
   color: var(--gold);
   font-family: var(--display);
-  font-size: clamp(32px, 4vw, 48px);
+  font-size: 48px;
   font-weight: 400;
   line-height: 60px;
   text-transform: uppercase;
@@ -369,7 +367,7 @@
 .about-materials {
   display: block;
   width: 100%;
-  height: clamp(300px, 42vw, 560px);
+  height: clamp(500px, 72vw, 718px);
   object-fit: cover;
   object-position: center 48%;
 }
@@ -377,24 +375,24 @@
 .about-team {
   max-width: 1280px;
   margin: 0 auto;
-  padding: 60px 4% 90px;
+  padding: 128px 104px 128px;
 }
 
 .about-team-heading {
-  max-width: 720px;
-  margin: 0 auto 32px;
+  max-width: 850px;
+  margin: 0 auto 48px;
   text-align: center;
 }
 
 .about-team-heading h2 {
-  margin-bottom: 12px;
+  margin-bottom: 16px;
 }
 
 .about-team-heading p {
   margin: 0;
-  color: #596176;
-  font-size: 13px;
-  line-height: 1.8;
+  color: var(--text-body);
+  font-size: 18px;
+  line-height: 30px;
 }
 
 .about-founder {
@@ -416,7 +414,7 @@
 
   color: var(--gold);
   font-family: var(--sans);
-  font-size: clamp(18px, 2.6vw, 30px);
+  font-size: 30px;
   font-weight: 500;
 }
 
@@ -438,8 +436,8 @@
 
 .about-team-grid figcaption {
   padding-top: 8px;
-  color: #434b5d;
-  font-size: 11px;
+  color: var(--text-body);
+  font-size: 14px;
   text-transform: uppercase;
 }
 
@@ -489,12 +487,16 @@
   margin-top: 24px;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
   .about-company {
     min-height: auto;
     grid-template-columns: 1fr;
     gap: 4px;
     padding: 76px 7%;
+  }
+
+  .about-capacity {
+    padding-inline: 7%;
   }
 
   .about-company-gallery {
@@ -539,14 +541,6 @@
     height: 445px;
   }
 
-  .about-team {
-    padding: 32px 3% 60px;
-  }
-
-  .about-team-heading {
-    margin-bottom: 22px;
-  }
-
   .about-team-grid img {
     height: clamp(250px, 42vw, 360px);
   }
@@ -560,11 +554,11 @@
 
   .about-statement {
     min-height: 165px;
-    padding: 64px 7%;
+    padding: 128px 104px;
   }
 
   .about-statement p {
-    font-size: 14px;
+    font-size: 18px;
   }
 
   .about-company {
@@ -628,6 +622,7 @@
 
   .about-capacity {
     min-height: 290px;
+    padding-inline: 6%;
   }
 
   .about-materials {

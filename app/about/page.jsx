@@ -85,9 +85,11 @@ export default function AboutPage() {
         </header>
         <div className="about-founder">
           <img src="/founder.webp" alt="Array founder Prinya Thanathirakul" />
-          <div>
-            <h3>Prinya Thanathirakul</h3>
-            <span className="about-eyebrow">Architect &amp; Founder</span>
+          <div className="about-founder-bio">
+            <div className="about-founder-heading">
+              <h3>Prinya Thanathirakul</h3>
+              <span className="about-eyebrow">Architect &amp; Founder</span>
+            </div>
             <p>With over 20 years of experience in residential architecture and construction, our founder established Array Construction in 2004. Guided by architectural expertise, he leads the company’s approach to creating homes that balance aesthetics, functionality, budget, and construction quality.</p>
           </div>
         </div>

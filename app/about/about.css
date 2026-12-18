@@ -152,9 +152,10 @@
 }
 
 .about-company-copy {
-  max-width: 620px;
+  width: 100%;
+  max-width: none;
   align-self: center;
-  padding-left: 15%;
+  padding: 0;
 }
 
 .about-eyebrow {
@@ -170,7 +171,7 @@
   font-size: 24px;
   line-height: 34px;
   text-transform: uppercase;
-  text-align: right;
+  text-align: left;
 }
 
 .about-company-copy p,
@@ -411,11 +412,21 @@
 }
 
 .about-founder h3 {
-
+  margin: 0;
   color: var(--gold);
   font-family: var(--sans);
   font-size: 30px;
   font-weight: 500;
+}
+
+.about-founder-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.about-founder p {
+  margin: 24px 0 0;
 }
 
 .about-team-grid {
@@ -487,16 +498,12 @@
   margin-top: 24px;
 }
 
-@media (max-width: 1000px) {
+@media (max-width: 900px) {
   .about-company {
     min-height: auto;
     grid-template-columns: 1fr;
     gap: 4px;
-    padding: 76px 7%;
-  }
-
-  .about-capacity {
-    padding-inline: 7%;
+    padding: 128px 104px;
   }
 
   .about-company-gallery {
@@ -511,13 +518,25 @@
   }
 
   .about-company-copy {
-    max-width: 620px;
+    padding: 0;
   }
 
   .about-philosophy {
     min-height: auto;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "main"
+      "copy";
     gap: 6%;
-    padding: 78px 7%;
+    padding: 128px 104px;
+  }
+
+  .about-philosophy-main {
+    grid-area: main;
+  }
+
+  .about-philosophy-copy {
+    grid-area: copy;
   }
 
   .about-philosophy-main {
@@ -534,7 +553,7 @@
 
   .about-expertise-copy {
     max-width: 700px;
-    padding: 55px 8%;
+    padding: 128px 36px 128px 72px;
   }
 
   .about-founder > img {
@@ -554,7 +573,7 @@
 
   .about-statement {
     min-height: 165px;
-    padding: 128px 104px;
+    padding: 64px 24px;
   }
 
   .about-statement p {
@@ -562,7 +581,7 @@
   }
 
   .about-company {
-    padding: 58px 6%;
+    padding: 64px 24px;
   }
 
   .about-company-gallery {
@@ -577,14 +596,6 @@
     gap: 4px;
   }
 
-  .about-company-side {
-    gap: 25px;
-  }
-
-  .about-company-copy {
-    padding: 0 2%;
-  }
-
   .about-company-copy h1 {
     font-size: 20px;
   }
@@ -596,7 +607,7 @@
   .about-philosophy {
     grid-template-columns: 1fr;
     gap: 35px;
-    padding: 65px 7%;
+    padding: 64px 24px;
   }
 
   .about-philosophy-copy > img {
@@ -622,7 +633,11 @@
 
   .about-capacity {
     min-height: 290px;
-    padding-inline: 6%;
+    padding: 64px 24px;
+  }
+
+  .about-expertise-copy {
+    padding: 64px 24px;
   }
 
   .about-materials {
@@ -630,7 +645,7 @@
   }
 
   .about-team {
-    padding: 68px 6% 75px;
+    padding: 64px 24px;
   }
 
   .about-team-heading h2 {
@@ -640,7 +655,21 @@
   .about-founder {
     grid-template-columns: 1fr;
     gap: 25px;
-    margin-bottom: 36px;
+    margin-bottom: 8px;
+  }
+
+  .about-founder h3 {
+    font-size: clamp(24px, 7vw, 34px);
+    line-height: 1.2;
+  }
+
+  .about-founder .about-eyebrow {
+    display: block;
+  }
+
+  .about-founder p {
+    text-align: left;
+    line-height: 1.6;
   }
 
   .about-founder > img {
@@ -662,6 +691,6 @@
 
   .about-contact-panel {
     width: 88%;
-    padding: 36px 7%;
+    padding: 48px 8%;
   }
 }

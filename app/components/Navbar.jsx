@@ -17,6 +17,7 @@ export default function Navbar({ homePage = false }) {
   const [language, setLanguage] = useState('EN')
   const [languageOpen, setLanguageOpen] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
+  const headerRef = useRef(null)
   const languageRef = useRef(null)
   const menuButtonRef = useRef(null)
   const drawerCloseRef = useRef(null)
@@ -26,17 +27,23 @@ export default function Navbar({ homePage = false }) {
     if (!hero) return
 
     function updateHeaderStyle() {
-      const headerHeight = document.querySelector('.site-header')?.getBoundingClientRect().height ?? 80
-      setOverHero(hero.getBoundingClientRect().bottom > headerHeight)
+      const headerBottom = headerRef.current?.getBoundingClientRect().bottom ?? 80
+      setOverHero(hero.getBoundingClientRect().bottom > headerBottom)
     }
 
-    const frame = window.requestAnimationFrame(updateHeaderStyle)
-    window.addEventListener('scroll', updateHeaderStyle, { passive: true })
+    let frame = 0
+    function scheduleHeaderStyleUpdate() {
+      window.cancelAnimationFrame(frame)
+      frame = window.requestAnimationFrame(updateHeaderStyle)
+    }
+
+    updateHeaderStyle()
+    window.addEventListener('scroll', scheduleHeaderStyleUpdate, { passive: true, capture: true })
     window.addEventListener('resize', updateHeaderStyle)
 
     return () => {
       window.cancelAnimationFrame(frame)
-      window.removeEventListener('scroll', updateHeaderStyle)
+      window.removeEventListener('scroll', scheduleHeaderStyleUpdate, true)
       window.removeEventListener('resize', updateHeaderStyle)
     }
   }, [])
@@ -63,7 +70,7 @@ export default function Navbar({ homePage = false }) {
 
   useEffect(() => {
     function closeMenusOnDesktopResize() {
-      if (window.innerWidth > 640) {
+      if (window.innerWidth > 1024) {
         setMobileOpen(false)
         setLanguageOpen(false)
       }
@@ -83,7 +90,7 @@ export default function Navbar({ homePage = false }) {
 
     return () => {
       document.body.style.overflow = previousOverflow
-      if (window.innerWidth <= 640) menuButton?.focus()
+      if (window.innerWidth <= 1024) menuButton?.focus()
     }
   }, [mobileOpen])
 
@@ -98,7 +105,7 @@ export default function Navbar({ homePage = false }) {
   }
 
   return (
-    <header className={`site-header${overHero ? '' : ' site-header--solid'}${mobileOpen ? ' site-header--menu-open' : ''}`}>
+    <header ref={headerRef} className={`site-header${overHero ? '' : ' site-header--solid'}${mobileOpen ? ' site-header--menu-open' : ''}`}>
       <BrandMark light={overHero} href={homePage ? '/' : '#top'} />
       <nav className="main-nav" aria-label="Main navigation">
         {links.map(([label, href]) => <a href={getLinkHref(href)} key={href}>{label}</a>)}

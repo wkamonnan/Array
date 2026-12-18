@@ -256,7 +256,7 @@ main {
 
 .site-header--solid {
   color: var(--navy);
-  background: var(--paper);
+  background: var(--bg-white);
 }
 
 .brand {
